@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Помогатор-Шмалятор - Помощник для курсовых по ж/д линиям</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                🚂 Помогатор-Шмалятор
+            </div>
+            <nav class="nav">
+                <a href="#features">Возможности</a>
+                <a href="#pricing">Цены</a>
+                <a href="#download">Скачать</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Забудь о сложных расчетах в курсовых</h1>
+                <p>Автоматизируй расчеты железнодорожных линий с помощью AI-помощника</p>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">Скачать бесплатно</a>
+                    <a href="https://t.me/pomogator_wmalyator" class="btn btn-secondary">Купить лицензию в Telegram</a>
+                </div>
+                <!-- Добавляем счетчик покупателей -->
+                <div class="customer-counter" id="customerCounter"></div>
+            </div>
+            <div class="hero-image">
+                <div class="train-collection">
+                    <div class="train-row">🚂 🚄 🚆 🚇 🚊</div>
+                    <div class="train-text">Автоматизация расчетов</div>
+                    <div class="train-row">🛤️ 📊 📈 📉 🎯</div>
+                    <div class="train-subtext">От трассировки до экономики</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Возможности -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Что умеет Помогатор-Шмалятор?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧮</div>
+                    <h3>Авторасчет разделов</h3>
+                    <p>Автоматически рассчитывает все разделы курсовой: от трассировки до экономики</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-помощник</h3>
+                    <p>Объясняет каждый шаг расчета и помогает понять методику</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Готовый код</h3>
+                    <p>Выдает код Python/MATLAB для построения графиков и проверки</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Автооформление</h3>
+                    <p>Форматирует таблицы и графики по ГОСТу для вставки в Word</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Выбери подписку</h2>
+            <div class="pricing-grid">
+                <!-- Пробная версия -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Бесплатная</h3>
+                        <div class="price">0₽</div>
+                    </div>
+                    <ul class="features-list">
+                        <li>✅ 2 раздела в день</li>
+                        <li>✅ Базовые расчеты</li>
+                        <li>❌ Без AI-помощника</li>
+                        <li>❌ Без автооформления</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="downloadApp()">Скачать</button>
+                </div>
+
+                <!-- Месячная подписка -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Популярная</div>
+                    <div class="pricing-header">
+                        <h3>1 месяц</h3>
+                        <div class="price">500₽</div>
+                    </div>
+                    <ul class="features-list">
+                        <li>✅ Все разделы без ограничений</li>
+                        <li>✅ Полный AI-помощник</li>
+                        <li>✅ Автооформление по ГОСТу</li>
+                        <li>✅ Техподдержка</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openTelegram()">Купить ключ</button>
+                </div>
+
+                <!-- 3 месяца -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>3 месяца</h3>
+                        <div class="price">1200₽</div>
+                        <div class="price-note">Экономия 300₽</div>
+                    </div>
+                    <ul class="features-list">
+                        <li>✅ Все разделы без ограничений</li>
+                        <li>✅ Полный AI-помощник</li>
+                        <li>✅ Автооформление по ГОСТу</li>
+                        <li>✅ Приоритетная поддержка</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openTelegram()">Купить ключ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Telegram продажи -->
+    <!-- Telegram продажи -->
+<section class="telegram-sales">
+    <div class="container">
+        <div class="telegram-info">
+            <h2>🚀 Получи лицензию за 5 минут!</h2>
+            <p style="font-size: 1.2rem; color: #00ff33; margin-bottom: 3rem;">Покупка через Telegram - быстро, удобно и безопасно</p>
+            
+            <div class="telegram-steps">
+                <div class="telegram-step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">💬</div>
+                    <h4>Напиши в Telegram</h4>
+                    <p>Наш менеджер ответит в течение 5 минут</p>
+                </div>
+                
+                <div class="telegram-step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">💳</div>
+                    <h4>Оплати картой</h4>
+                    <p>Безопасный перевод</p>
+                </div>
+                
+                <div class="telegram-step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">🔑</div>
+                    <h4>Получи ключ</h4>
+                    <p>Лицензию пришлем сразу после оплаты</p>
+                </div>
+                
+                <div class="telegram-step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">🚀</div>
+                    <h4>Начинай работать</h4>
+                    <p>Все премиум-функции разблокированы!</p>
+                </div>
+            </div>
+            
+            <a href="https://t.me/pomogator_wmalyator" class="btn btn-telegram">
+                📱 Написать в Telegram
+            </a>
+            
+            <div class="telegram-guarantee">
+                <div class="guarantee-icon">⚡</div>
+                <div class="guarantee-text">Ключ в течение 5 минут после оплаты!</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2>❓ Частые вопросы</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Как купить лицензию?</h3>
+                    <p>Напишите в Telegram, укажите нужный тариф и произведите оплату. Ключ придет в течение 5 минут.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Что если ключ не работает?</h3>
+                    <p>Напишите в Telegram с указанием email и проблемы - мы все исправим!</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Можно ли продлить подписку?</h3>
+                    <p>Да, просто купите новую лицензию - срок действия добавится к текущему.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Скачать -->
+    <section id="download" class="download">
+        <div class="container">
+            <h2>Скачай приложение</h2>
+            <div class="download-content">
+                <div class="download-info">
+                    <h3>Помогатор-Шмалятор v1.0</h3>
+                    <p>Версия для Windows 10/11</p>
+                    <div class="system-requirements">
+                        <h4>Системные требования:</h4>
+                        <ul>
+                            <li>💻 Windows 10/11</li>
+                            <li>⚡ 4GB оперативной памяти</li>
+                            <li>💾 500MB свободного места</li>
+                            <li>🌐 Интернет (для активации)</li>
+                        </ul>
+                    </div>
+                    <div class="download-buttons">
+                        <button class="btn btn-primary btn-large" onclick="downloadApp()">
+                            ⬇️ Скачать бесплатно (15 MB)
+                        </button>
+                        <p class="download-note">После установки напишите в Telegram для покупки лицензии</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Помогатор-Шмалятор. Помогаем студентам с 2024 года!</p>
+            <div class="footer-links">
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Условия использования</a>
+                <a href="https://t.me/pomogator_wmalyator">Техподдержка в Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
